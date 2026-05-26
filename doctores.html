@@ -1,0 +1,320 @@
+<!DOCTYPE html> 
+<html>
+
+<head>
+ <title>Doctores - Consultorio BHO</title>
+ <meta charset="utf-8">
+
+<style>
+
+*{
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#eaf4f4;
+ margin:0;
+}
+
+header{
+ background-color:#5dade2;
+ padding:30px;
+ position:relative;
+ text-align:center;
+}
+
+.logo{
+ width:100px;
+ height:100px;
+ position:absolute;
+ left:30px;
+ top:15px;
+}
+
+h1{
+ color:white;
+}
+
+table{
+ width:80%;
+ border-collapse:collapse;
+ background-color:white;
+}
+
+th{
+ background-color:#2874a6;
+ color:white;
+ padding:10px;
+}
+
+td{
+ border:1px solid #ccc;
+ padding:10px;
+}
+
+tr:hover{
+ background-color:#d6eaf8;
+}
+
+article{
+ float:left;
+ padding:20px;
+ width:70%;
+}
+
+nav{
+ float:left;
+ width:15%;
+ height:700px;
+ background:#2874a6;
+ padding:20px;
+ min-height:35vh;
+}
+
+nav ul{
+ list-style-type:none;
+ padding:0;
+}
+
+nav ul li{
+ padding:10px;
+}
+
+nav ul li a{
+ color:white;
+ text-decoration:none;
+}
+
+nav ul li a:hover{
+ color:#aed6f1;
+}
+
+.imagen{
+ width:150px;
+ border-radius:10px;
+ margin-top:20px;
+}
+
+footer{
+ background-color:#5dade2;
+ color:white;
+ text-align:center;
+ padding:15px;
+ clear:both;
+ margin-top:20px;
+}
+
+  </style>
+ </head>
+
+<body>
+
+<header>
+
+<img src="BHO.png" class="logo">
+
+ <h1>Doctores</h1>
+</header>
+
+<section>
+
+ <nav>
+  <ul>
+    <li><a href="index.html">Inicio</a></li>
+  </ul>
+ </nav>
+
+<article>
+
+<table>
+ <tr>
+   <th>Nombre</th>
+   <th>Edad</th>
+   <th>Sexo</th>
+   <th>Fecha nacimiento</th>
+   <th>Cedula</th>
+   <th>Especialidad</th>
+   <th>Sub especialidad</th>
+   <th>RFC</th>
+   <th>Telefono personal</th>
+   <th>Telefono consultorio</th>
+   <th>Correo</th>
+   <th>Horario L-V</th>
+   <th>Horario S-D</th>
+ </tr>
+
+ <tr>
+   <td>Dr. Armando Casas Rico</td>
+   <td>38</td>
+   <td>Masculino</td>
+   <td>1985-05-12</td>
+   <td>8234567</td>
+   <td>Medicina General</td>
+   <td>Nutricion Clinica</td>
+   <td>CARA850512H89</td>
+   <td>(656)111-2233</td>
+   <td>(656)600-1000</td>
+   <td>acasas@consultorio.com</td>
+   <td>08:00 - 14:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dra. Lorena Islas Paz</td>
+   <td>33</td>
+   <td>Femenino</td>
+   <td>1990-08-24</td>
+   <td>9512348</td>
+   <td>Pediatria</td>
+   <td>Neonatologia</td>
+   <td>ISPL900824T21</td>
+   <td>(656)222-3344</td>
+   <td>(656)600-1001</td>
+   <td>lislas@consultorio.com</td>
+   <td>15:00 - 21:00</td>
+   <td>09:00 - 15:00</td>
+ </tr>
+
+ <tr>
+   <td>Dr. Sergio Pena Nieto</td>
+   <td>45</td>
+   <td>Masculino</td>
+   <td>1978-11-03</td>
+   <td>7421093</td>
+   <td>Medicina General</td>
+   <td>Manejo de Diabetes</td>
+   <td>PENS781103M55</td>
+   <td>(656)333-4455</td>
+   <td>(656)600-1002</td>
+   <td>spena@consultorio.com</td>
+   <td>09:00 - 17:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dra. Monica Galindo S.</td>
+   <td>41</td>
+   <td>Femenino</td>
+   <td>1982-01-15</td>
+   <td>10239485</td>
+   <td>Ginecologia</td>
+   <td>Colposcopia</td>
+   <td>GASM820115R30</td>
+   <td>(656)444-5566</td>
+   <td>(656)600-1003</td>
+   <td>mgalindo@consultorio.com</td>
+   <td>Descanso</td>
+   <td>08:00 - 20:00</td>
+ </tr>
+
+ <tr>
+   <td>Dr. Hugo Sanchez Marquez</td>
+   <td>48</td>
+   <td>Masculino</td>
+   <td>1977-07-11</td>
+   <td>5566778</td>
+   <td>Traumatologia</td>
+   <td>Ortopedia</td>
+   <td>SAMH770711K10</td>
+   <td>(656)555-6677</td>
+   <td>(656)600-1004</td>
+   <td>hsanchez@consultorio.com</td>
+   <td>08:00 - 15:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dra. Elena Poniatowska A.</td>
+   <td>39</td>
+   <td>Femenino</td>
+   <td>1986-05-19</td>
+   <td>4433221</td>
+   <td>Dermatologia</td>
+   <td>Dermocosmetica</td>
+   <td>POAE860519L22</td>
+   <td>(656)666-7788</td>
+   <td>(656)600-1005</td>
+   <td>eponiatowska@consultorio.com</td>
+   <td>11:00 - 19:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dr. Francisco Toledo R.</td>
+   <td>52</td>
+   <td>Masculino</td>
+   <td>1973-07-17</td>
+   <td>3344556</td>
+   <td>Cardiologia</td>
+   <td>Ecocardiografia</td>
+   <td>TORF730717H01</td>
+   <td>(656)777-8899</td>
+   <td>(656)600-1006</td>
+   <td>ftoledo@consultorio.com</td>
+   <td>09:00 - 14:00</td>
+   <td>Guardias</td>
+ </tr>
+
+ <tr>
+   <td>Dra. Frida Kahlo C.</td>
+   <td>35</td>
+   <td>Femenino</td>
+   <td>1990-07-06</td>
+   <td>2299887</td>
+   <td>Psicologia</td>
+   <td>Terapia Cognitiva</td>
+   <td>KACF900706M33</td>
+   <td>(656)888-9900</td>
+   <td>(656)600-1007</td>
+   <td>fkahlo@consultorio.com</td>
+   <td>14:00 - 20:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dr. Diego Rivera M.</td>
+   <td>50</td>
+   <td>Masculino</td>
+   <td>1975-12-08</td>
+   <td>1122334</td>
+   <td>Oftalmologia</td>
+   <td>Cirugia Refractiva</td>
+   <td>RIMD751208R99</td>
+   <td>(656)999-0011</td>
+   <td>(656)600-1008</td>
+   <td>drivera@consultorio.com</td>
+   <td>08:00 - 16:00</td>
+   <td>Descanso</td>
+ </tr>
+
+ <tr>
+   <td>Dra. Sor Juana Ines C.</td>
+   <td>42</td>
+   <td>Femenino</td>
+   <td>1983-11-12</td>
+   <td>9988776</td>
+   <td>Endocrinologia</td>
+   <td>Tiroides</td>
+   <td>ASOC831112P12</td>
+   <td>(656)000-1122</td>
+   <td>(656)600-1009</td>
+   <td>sjuana@consultorio.com</td>
+   <td>10:00 - 18:00</td>
+   <td>09:00 - 13:00</td>
+ </tr>
+  </table>
+
+<img src="Jaz.png" class="imagen">
+
+ </article>
+</section>
+
+ <footer>
+  <p>Evelyn Ivonne Granados Aguirre</p>
+  <p>No. Control: 0551</p>
+  <p>4-I Programacion</p>
+ </footer>
+
+</body>
+</html>

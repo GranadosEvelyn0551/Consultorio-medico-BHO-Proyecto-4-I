@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <title>Consultas - Consultorio BHO</title>
+ <meta charset="utf-8">
+
+<style>
+
+*{
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#eaf4f4;
+ margin:0;
+}
+
+header{
+ background-color:#5dade2;
+ padding:30px;
+ position:relative;
+ text-align:center;
+}
+
+.logo{
+ width:100px;
+ height:100px;
+ position:absolute;
+ left:30px;
+ top:15px;
+}
+
+h1{
+ color:white;
+}
+
+th{
+ background-color:#2874a6;
+ color:white;
+ padding:10px;
+}
+
+td{
+ border:1px solid #ccc;
+ padding:10px;
+}
+
+tr:hover{
+ background-color:#d6eaf8;
+}
+
+article{
+ float:left;
+ padding:20px;
+ width:70%;
+}
+
+nav{
+ float:left;
+ width:15%;
+ height:700px;
+ background:#2874a6;
+ padding:20px;
+ min-height:35vh;
+}
+
+nav ul{
+ list-style-type:none;
+ padding:0;
+}
+
+nav ul li{
+ padding:10px;
+}
+
+nav ul li a{
+ color:white;
+ text-decoration:none;
+}
+
+nav ul li a:hover{
+ color:#aed6f1;
+}
+
+table{
+ width:80%;
+ border-collapse:collapse;
+ background-color:white;
+}
+
+.imagen{
+ width:250px;
+ border-radius:10px;
+ margin-top:20px;
+}
+
+footer{
+ background-color:#5dade2;
+ color:white;
+ text-align:center;
+ padding:15px;
+ clear:both;
+ margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+ <header>
+
+<img src="BHO.png" class="logo">
+
+  <h1>Consultas</h1>
+ </header>
+<section>
+
+<nav>
+ <ul>
+  <li><a href="index.html">Inicio</a></li>
+ </ul>
+</nav>
+
+<article>
+<table>
+ <tr>
+  <th>Fecha y hora</th>
+  <th>Paciente</th>
+  <th>Doctor</th>
+  <th>Consultorio</th>
+  <th>Motivo</th>
+  <th>Diagnostico</th>
+  <th>Signos vitales</th>
+  <th>Tratamiento</th>
+  <th>Recomendaciones</th>
+ </tr>
+
+ <tr>
+  <td>2026-02-07 09:30</td>
+  <td>Javier Corral Rios</td>
+  <td>Dr. Armando Casas Rios</td>
+  <td>Consultorio 1</td>
+  <td>Dolor garganta</td>
+  <td>Faringitis</td>
+  <td>Temp 38.5C</td>
+  <td>Amoxiliano</td>
+  <td>Reposo y abundantes liquidos</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-18 16:00</td>
+  <td>Sofia Villalobos Paz</td>
+  <td>Dra. Lorena Islas</td>
+  <td>Consultorio 3</td>
+  <td>Control prenatal</td>
+  <td>Embarazo sano</td>
+  <td>TA 110/70</td>
+  <td>Acido folico</td>
+  <td>Si es posible acudir a otra revision</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-18 17:15</td>
+  <td>Ricardo Soto Mayor</td>
+  <td>Dr. Sergio Peña</td>
+  <td>Consultorio 2</td>
+  <td>Dolor abdominal</td>
+  <td>Gastritis aguda</td>
+  <td>TA 120/80</td>
+  <td>Omeprazol</td>
+  <td>Dieta blanda, evitar picantes</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-17 09:30</td>
+  <td>Elena Rosales Ortiz</td>
+  <td>Dr. Armando Casas</td>
+  <td>Consultorio 1</td>
+  <td>Control de peso</td>
+  <td>Obesidad G1</td>
+  <td>TA 130/85, 92 kg</td>
+  <td>Dieta hipocalorica</td>
+  <td>Ejercicio 30 min diarios</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-17 09:30</td>
+  <td>Lucia Fernandez G.</td>
+  <td>Dra. Monica Galindo</td>
+  <td>Consultorio 2</td>
+  <td>Asma</td>
+  <td>Crisis asmatica</td>
+  <td>SatO2 92%, FR 24</td>
+  <td>Salbutamol c/4h</td>
+  <td>Evitar alfombras y polvo</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-17 11:00</td>
+  <td>Maria Vega Solis</td>
+  <td>Dra. Lorena Islas</td>
+  <td>Consultorio 1</td>
+  <td>Control de peso</td>
+  <td>DM2</td>
+  <td>Glucosa 160 mg/dL</td>
+  <td>Metformina 850 mg</td>
+  <td>Monitoreo diario</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-26 10:00</td>
+  <td>Alberto Dominguez</td>
+  <td>Dra. Elena Poniatowska</td>
+  <td>Consultorio 5</td>
+  <td>Erupcion cutanea en brazos</td>
+  <td>Dermatitis atopica</td>
+  <td>TA 118/76, Temp 36.5C</td>
+  <td>Hidrocortisona</td>
+  <td>Usar jabon neutro y evitar ropa de lana</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-18 11:30</td>
+  <td>Beatriz Luna Silva</td>
+  <td>Dr. Francisco Toledo</td>
+  <td>Consultorio 6</td>
+  <td>Palpitaciones frecuentes</td>
+  <td>Arritmia supraventicular</td>
+  <td>FC 95 lpm, TA 140/90</td>
+  <td>Propranolol 20 mg</td>
+  <td>Realizar electrocardiograma</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-18 14:45</td>
+  <td>Roberto Gomez N.</td>
+  <td>Dr. Diego Rivera</td>
+  <td>Consultorio 8</td>
+  <td>Vision borrosa y ardor</td>
+  <td>Astigmatismo</td>
+  <td>TA 120/80</td>
+  <td>Gotas lubricantes</td>
+  <td>Uso de lentes graduados con filtro azul</td>
+ </tr>
+
+ <tr>
+  <td>2026-02-26 04:30</td>
+  <td>Mariana Vega Solis</td>
+  <td>Dra. Sor Juana Ines</td>
+  <td>Consultorio 9</td>
+  <td>Revision de perfil tiroide</td>
+  <td>Hipotiroidismo</td>
+  <td>Peso 58 kg, FC 64 lpm</td>
+  <td>Levorivoxina 25 mcg</td>
+  <td>Repetir perfil tiroideo en 6 meses</td>
+ </tr>
+</table>
+
+<img src="blajas.png" class="imagen">
+
+ </article>
+</section>
+
+ <footer>
+  <p>Evelyn Ivonne Granados Aguirre</p>
+  <p>No. Control: 0551</p>
+  <p>4-I Programacion</p>
+ </footer>
+
+ </body>
+</html>

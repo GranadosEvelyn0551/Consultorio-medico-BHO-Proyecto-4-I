@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <title>Pacientes - Consultorio BHO</title>
+ <meta charset="utf-8">
+
+<style> 
+
+*{
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#eaf4f4;
+ margin:0;
+}
+
+header{
+ background-color:#5dade2;
+ padding:30px;
+ position:relative;
+ text-align:center;
+}
+
+.logo{
+ width:100px;
+ height:100px;
+ position:absolute;
+ left:30px;
+ top:15px;
+}
+
+h1{
+ color:white;
+}
+
+table{
+ width:80%;
+ border-collapse:collapse;
+ background-color:white;
+}
+
+th{
+ background-color:#2874a6;
+ color:white;
+ padding:10px;
+}
+
+td{
+ border:1px solid #ccc;
+ padding:10px;
+}
+
+tr:hover{
+ background-color:#d6eaf8;
+}
+
+article{
+ float:left;
+ padding:20px;
+ width:70%;
+}
+
+nav{
+ float:left;
+ width:15%;
+ height:700px;
+ background:#2874a6;
+ padding:20px;
+ min-height:35vh;
+}
+
+nav ul{
+ list-style-type:none;
+ padding:0;
+}
+
+nav ul li{
+ padding:10px;
+}
+
+nav ul li a{
+ color:white;
+ text-decoration:none;
+}
+
+nav ul li a:hover{
+ color:#aed6f1;
+}
+
+.imagen{
+ width:250px;
+ border-radius:10px;
+ margin-top:20px;
+}
+
+footer{
+ background-color:#5dade2;
+ color:white;
+ text-align:center;
+ padding:15px;
+ clear:both;
+ margin-top:20px;
+}
+
+ </style>
+</head>
+
+<body>
+
+<header>
+
+ <img src="BHO.png" class="logo">
+
+ <h1>Pacientes</h1>
+
+</header>
+
+<section>
+
+<nav>
+ <ul>
+  <li><a href="index.html">Inicio</a></li>
+ </ul>
+</nav>
+
+<article>
+
+<table>
+ <tr>
+  <th>Nombre</th>
+  <th>Edad</th>
+  <th>Correo</th>
+  <th>Telefono</th>
+  <th>Tipo de sangre</th>
+  <th>Alergias</th>
+  <th>Enfermedades cronicas</th>
+  <th>Antecedentes medicos</th>
+  <th>Contacto de emergencia</th>
+  <th>Telefono de emergencia</th>
+ </tr>
+
+ <tr>
+  <td>Elena Rosales Ortiz</td>
+  <td>28</td>
+  <td>elena.rosales@email.com</td>
+  <td>(656) 123-4567</td>
+  <td>O+</td>
+  <td>Penicilina</td>
+  <td>Ninguna</td>
+  <td>Apendicectomia (2018)</td>
+  <td>Roberto Rosales</td>
+  <td>(656) 987-6543</td>
+ </tr>
+
+ <tr>
+  <td>Carlos Mendez Lugo</td>
+  <td>54</td>
+  <td>carlos.mendez@email.com</td>
+  <td>(656) 234-5678</td>
+  <td>A-</td>
+  <td>Ninguna</td>
+  <td>Hipertension</td>
+  <td>Fumador (recuperado)</td>
+  <td>Laura Mendez</td>
+  <td>(656) 876-5432</td>
+ </tr>
+
+ <tr>
+  <td>Sofia Villalobos Paz</td>
+  <td>12</td>
+  <td>sofia.villalobos@email.com</td>
+  <td>(656) 345-6789</td>
+  <td>B+</td>
+  <td>Polen, Acaros</td>
+  <td>Asma bronquial</td>
+  <td>Fractura de radio</td>
+  <td>Arturo Villalobos</td>
+  <td>(656) 765-4321</td>
+ </tr>
+
+ <tr>
+  <td>Ricardo Soto Mayor</td>
+  <td>67</td>
+  <td>ricardo.soto@email.com</td>
+  <td>(656) 456-7890</td>
+  <td>O-</td>
+  <td>Mariscos</td>
+  <td>Diabetes Tipo 2</td>
+  <td>Cirugia de cadera</td>
+  <td>Rosa Elvia Soto</td>
+  <td>(656) 654-3210</td>
+ </tr>
+
+ <tr>
+  <td>Lucia Fernandez G.</td>
+  <td>31</td>
+  <td>lucia.fdez@email.com</td>
+  <td>(656) 567-8901</td>
+  <td>AB+</td>
+  <td>Sulfas</td>
+  <td>Hipotiroidismo</td>
+  <td>Ninguno</td>
+  <td>Pedro Fernandez</td>
+  <td>(656) 543-2109</td>
+ </tr>
+
+ <tr>
+  <td>Javier Corral Rios</td>
+  <td>42</td>
+  <td>javier.corral@email.com</td>
+  <td>(656) 678-9012</td>
+  <td>O+</td>
+  <td>Ninguna</td>
+  <td>Obesidad G1</td>
+  <td>Padre con DM2</td>
+  <td>Marta Rios</td>
+  <td>(656) 432-1098</td>
+ </tr>
+
+ <tr>
+  <td>Mariana Vega Solis</td>
+  <td>25</td>
+  <td>mariana.vega@email.com</td>
+  <td>(656) 789-0123</td>
+  <td>A+</td>
+  <td>Latex</td>
+  <td>Ninguna</td>
+  <td>Colecistectomia</td>
+  <td>Enrique Vega</td>
+  <td>(656) 321-0987</td>
+ </tr>
+
+ <tr>
+  <td>Alberto Dominguez</td>
+  <td>19</td>
+  <td>alberto.dom@email.com</td>
+  <td>(656) 890-1234</td>
+  <td>B-</td>
+  <td>Nueces</td>
+  <td>Ninguna</td>
+  <td>Asma infantil</td>
+  <td>Sra. Dominguez</td>
+  <td>(656) 210-9876</td>
+ </tr>
+
+ <tr>
+  <td>Beatriz Luna Silva</td>
+  <td>73</td>
+  <td>beatriz.luna@email.com</td>
+  <td>(656) 901-2345</td>
+  <td>O+</td>
+  <td>Ninguna</td>
+  <td>Artritis</td>
+  <td>Histerectomia</td>
+  <td>Hijo de Beatriz</td>
+  <td>(656) 109-8765</td>
+ </tr>
+
+ <tr>
+  <td>Roberto Gomez N.</td>
+  <td>35</td>
+  <td>roberto.gomez@email.com</td>
+  <td>(656) 012-3456</td>
+  <td>AB-</td>
+  <td>Aspirina</td>
+  <td>Ninguna</td>
+  <td>Ninguno</td>
+  <td>Claudia Gomez</td>
+  <td>(656) 098-7654</td>
+ </tr>
+</table>
+
+<img src="pancracio.jpg" class="imagen">
+
+ </article>
+</section>
+
+<footer>
+ <p>Evelyn Ivonne Granados Aguirre</p>
+ <p>No. Control: 0551</p>
+ <p>4-I Programacion</p>
+</footer>
+
+</body>
+</html>
